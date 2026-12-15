@@ -1,0 +1,5 @@
+{"case_id":"CASE-001","severity":"high","opened_at":"2026-01-07T09:00:00Z","acknowledged_at":"2026-01-07T09:05:00Z","resolved_at":"2026-01-07T09:30:00Z"}
+{"case_id":"CASE-002","severity":"high","opened_at":"2026-01-07T13:00:00+04:00","acknowledged_at":"2026-01-07T13:15:00+04:00"}
+{"case_id":"CASE-003","severity":"high","opened_at":"2026-01-07T08:45:00Z"}
+{"case_id":"CASE-004","severity":"medium","opened_at":"2026-01-07T08:00:00Z","resolved_at":"2026-01-07T09:00:00Z"}
+{"case_id":"CASE-005","severity":"low","opened_at":"2026-01-07T08:00:00Z","acknowledged_at":"2026-01-07T08:00:00Z","resolved_at":"2026-01-07T08:00:00Z"}
